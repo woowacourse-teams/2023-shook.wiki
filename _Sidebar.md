@@ -5,4 +5,4 @@
 - [킥오프 미팅](https://github.com/woowacourse-teams/2023-shook/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
 
 # 🖼️ 프로젝트 기획 관련 문서
-- [사용자 스토리 맵핑] (https://github.com/woowacourse-teams/2023-shook/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%A7%B5%ED%95%91)
+- [사용자 스토리 맵핑](https://github.com/woowacourse-teams/2023-shook/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%A7%B5%ED%95%91)
