@@ -1,3 +1,11 @@
+## 목차
+
+1. [Webpack 설정](#Webpack-설정)
+2. [Babel 설정](#Babel-설정)
+3. [로더 및 플러그인 적용](#로더-및-플러그인-적용)
+
+> [예제 레포지토리](https://github.com/cruelladevil/boilerplate)
+
 ## Webpack 설정
 
 ### 설치
@@ -71,7 +79,7 @@ module.exports = merge(common, {
 });
 ```
 
-### package.json scripts
+### package.json 내 scripts 설정
 
 ```json
 {
@@ -125,6 +133,15 @@ module.exports = {
   ],
 };
 ```
+
+### @babel/preset-typescript
+
+- 타입체킹을 해주지 않음.
+
+### 참고 문서
+
+- [@babel/preset-env](https://babeljs.io/docs/babel-preset-env)
+- [@babel/preset-react](https://babeljs.io/docs/babel-preset-react)
 
 ## 로더 및 플러그인 적용
 
