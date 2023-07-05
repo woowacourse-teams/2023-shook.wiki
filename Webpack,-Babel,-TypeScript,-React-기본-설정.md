@@ -104,6 +104,8 @@ module.exports = merge(common, {
 - [resolve](https://webpack.js.org/configuration/resolve/)
 - [devServer](https://webpack.js.org/configuration/dev-server/)
 
+----------------------------------------------------------------------
+
 ## Babel 설정
 
 ### 설치
@@ -145,6 +147,8 @@ module.exports = {
 
 - [@babel/preset-env](https://babeljs.io/docs/babel-preset-env)
 - [@babel/preset-react](https://babeljs.io/docs/babel-preset-react)
+
+--------------------------------------------------------------------
 
 ## 로더 및 플러그인 적용
 
@@ -203,6 +207,8 @@ tsconfig.json
   "include": ["src"]
 }
 ```
+
+---------------------------------------
 
 ## React
 
