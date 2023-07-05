@@ -1,10 +1,11 @@
+> [예제 레포지토리](https://github.com/cruelladevil/boilerplate)를 참고하세요!
+
 ## 목차
 
 1. [Webpack 설정](#Webpack-설정)
 2. [Babel 설정](#Babel-설정)
 3. [로더 및 플러그인 적용](#로더-및-플러그인-적용)
-
-> [예제 레포지토리](https://github.com/cruelladevil/boilerplate)
+4. [React](#React)
 
 ## Webpack 설정
 
