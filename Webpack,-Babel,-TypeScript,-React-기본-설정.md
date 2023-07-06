@@ -183,7 +183,7 @@ module.exports = {
   },
   plugins: [
     new HtmlWebpackPlugin({
-      // public/index.html 파일을 사용함.
+      // public/index.html 파일을 사용함. 절대 경로, 상대 경로 모두 가능
       template: path.resolve(__dirname, 'public/index.html'),
     }),
   ],
