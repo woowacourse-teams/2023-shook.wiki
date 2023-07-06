@@ -158,6 +158,8 @@ module.exports = {
 npm i -D babel-loader ts-loader html-webpack-plugin typescript
 ```
 
+### 로더 및 플러그인 설정
+
 webpack.common.js
 
 ```js
@@ -171,6 +173,7 @@ module.exports = {
     rules: [
       {
         test: /\.tsx?$/,
+        // ts-loader -> babel-loader 순으로 실행 됨
         use: ['babel-loader', 'ts-loader'],
         exclude: /node_modules/,
       },
@@ -178,12 +181,15 @@ module.exports = {
   },
   plugins: [
     new HtmlWebpackPlugin({
+      // public/index.html 파일을 사용함.
       template: path.resolve(__dirname, 'public/index.html'),
     }),
   ],
   // ...
 };
 ```
+
+### 타입스크립트 설정
 
 tsconfig.json
 
