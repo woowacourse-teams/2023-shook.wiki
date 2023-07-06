@@ -34,7 +34,7 @@ module.exports = {
   // 번들링 결과물
   output: {
     filename: '[name].bundle.js',
-    // **절대 경로
+    // ** 절대 경로로 설정해야됨
     path: path.resolve(__dirname, 'dist'),
     clean: true,
   },
