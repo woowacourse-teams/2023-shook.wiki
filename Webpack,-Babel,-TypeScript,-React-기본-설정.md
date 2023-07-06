@@ -34,6 +34,7 @@ module.exports = {
   // 번들링 결과물
   output: {
     filename: '[name].bundle.js',
+    // **절대 경로
     path: path.resolve(__dirname, 'dist'),
     clean: true,
   },
@@ -101,6 +102,7 @@ module.exports = merge(common, {
 - [mode](https://webpack.js.org/configuration/mode/)  
 - [entry](https://webpack.js.org/configuration/entry-context/#entry)
 - [output](https://webpack.js.org/configuration/output/)
+- [output.path](https://webpack.js.org/configuration/output/#outputpath)
 - [resolve](https://webpack.js.org/configuration/resolve/)
 - [devServer](https://webpack.js.org/configuration/dev-server/)
 
