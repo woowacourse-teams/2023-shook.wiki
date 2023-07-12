@@ -1,5 +1,40 @@
 
+
 ## 📏 Git Branch 전략
+
+```mermaid
+---
+title : S-HOOK Git diagram
+---
+%%{init: { 'theme': 'base', 'gitGraph': {'showBranches': true, 'showCommitLabel': false } } }%%
+gitGraph
+commit
+branch develop order: 2
+commit
+commit
+checkout main
+merge develop
+branch hotfix order: 1
+commit
+checkout main
+merge hotfix
+checkout develop
+merge hotfix
+branch feature order: 3
+commit
+commit
+commit
+checkout develop
+merge feature
+checkout main
+merge develop
+checkout develop
+branch fix order: 4
+commit
+checkout develop
+merge fix
+```
+---
 
 branch | role | rule | description
 -- | -- | -- | --
