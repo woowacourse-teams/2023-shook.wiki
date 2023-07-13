@@ -27,12 +27,13 @@ commit
 checkout develop
 merge feature
 checkout main
-merge develop
 checkout develop
 branch fix order: 4
 commit
 checkout develop
 merge fix
+checkout main
+merge develop
 ```
 ---
 
