@@ -46,6 +46,9 @@ ex) config: 백엔드 프로젝트 환경 설정
 <li>config: 외부 라이브러리 관련 추가 및 설정</li>
 </ul>
 
+## Merge 전략
+- feat/ 에서 main으로 머지하는 경우, Squash and Merge를 수행한다.
+
 ## 이전 브랜치 전략
 ### 📏 Git Branch 전략
 
