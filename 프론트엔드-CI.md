@@ -1,3 +1,5 @@
+## frontend-ci.yml
+
 ```yml
 name: Frontend CI
 
@@ -6,8 +8,10 @@ on:
     branches: [main]
 
 jobs:
+  # 실행할 job의 이름
   lint:
     runs-on: ubuntu-latest
+    # 환경 변수
     env:
       working-directory: ./frontend
 
@@ -19,11 +23,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v3
 
+      # Node.js 셋업 
       - name: Use Node.js ${{ matrix.node-version }}
         uses: actions/setup-node@v3
         with:
           node-version: ${{ matrix.node-version }}
 
+      # 의존성 캐시
       - name: Cache dependencies
         id: cache
         uses: actions/cache@v3
