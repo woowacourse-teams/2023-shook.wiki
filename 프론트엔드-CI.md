@@ -8,7 +8,7 @@ on:
     branches: [main]
 
 jobs:
-  # 실행할 job의 이름
+  # 실행할 job의 이름 (lint, test, build)
   lint:
     runs-on: ubuntu-latest
     # 환경 변수
