@@ -6,48 +6,11 @@ name: Frontend CI
 on:
   pull_request:
     branches: [main]
+    types: [opened, synchronize, reopened]
+    paths:
+      - 'frontend/**'
 
 jobs:
-  # 실행할 job의 이름 (lint, test, build)
-  lint:
-    runs-on: ubuntu-latest
-    # 환경 변수
-    env:
-      working-directory: ./frontend
-
-    strategy:
-      matrix:
-        node-version: [18.x]
-
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v3
-
-      # Node.js 셋업 
-      - name: Use Node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v3
-        with:
-          node-version: ${{ matrix.node-version }}
-
-      # 의존성 캐시
-      - name: Cache dependencies
-        id: cache
-        uses: actions/cache@v3
-        with:
-          # cache의 대상을 정합니다. npm에서 의존성이 설치되는 디렉터리인 node_modules를 대상으로 합니다.
-          path: '**/node_modules'
-          # cache를 무효화하를 결정하는 기준은 의존성이 변경되면 함께 변경되는 파일인 package-lock.json을 기준으로 합니다.
-          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
-          # key가 유효하지 않은 경우 runner의 운영체제 값과 node라는 suffix를 key로 복구합니다.
-          # 결과적으로 package-lock.json이 변경되지 않았다면 캐싱된 node_modules를 사용합니다.
-          # 만약 복구될 캐시가 없다면 아래에서 사용할 cache-hit는 false가 됩니다.
-          restore-keys: |
-            ${{ runner.os }}-node-
-
-      - name: ESLint
-        run: npm run lint
-        working-directory: ${{ env.working-directory }}
-
   test:
     runs-on: ubuntu-latest
     env:
@@ -55,7 +18,7 @@ jobs:
 
     strategy:
       matrix:
-        node-version: [18.x]
+        node-version: [18.16.1]
 
     steps:
       - name: Checkout
@@ -75,48 +38,28 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-node-
 
-      - name: Install Dependencies
-        if: steps.cache.outputs.cache-hit != 'true'
-        run: npm ci
+      - name: ESLint
+        run: npm run lint
         working-directory: ${{ env.working-directory }}
-
+        if: always()
+      
       - name: Test
         run: npm test
         working-directory: ${{ env.working-directory }}
-
-  build:
-    runs-on: ubuntu-latest
-    env:
-      working-directory: ./frontend
-
-    strategy:
-      matrix:
-        node-version: [18.x]
-
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v3
-
-      - name: Use Node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v3
-        with:
-          node-version: ${{ matrix.node-version }}
-
-      - name: Cache dependencies
-        id: cache
-        uses: actions/cache@v3
-        with:
-          path: '**/node_modules'
-          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
-          restore-keys: |
-            ${{ runner.os }}-node-
-
-      - name: Install Dependencies
-        if: steps.cache.outputs.cache-hit != 'true'
-        run: npm ci
-        working-directory: ${{ env.working-directory }}
+        if: always()
 
       - name: Build
         run: npm run build
         working-directory: ${{ env.working-directory }}
+        if: always()
+
+      - name: Notify slack on CI fail
+        uses: 8398a7/action-slack@v3
+        with:
+          status: ${{ job.status }}
+          author_name: 프론트엔드 테스트 실패 알림
+          fields: repo, message, commit, author, action, eventName, ref, workflow, job, took
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        if: failure()
 ```
