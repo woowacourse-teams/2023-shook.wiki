@@ -1,7 +1,18 @@
-## frontend-ci.yml
+## Github Actions를 이용한 프론트엔드 테스트 CI
+
+### github action 설명서
 
 https://docs.github.com/ko/actions/using-workflows/workflow-syntax-for-github-actions
 https://docs.github.com/ko/actions/learn-github-actions/expressions#status-check-functions
+
+### 사용한 action 작업들
+
+- [checkout](https://github.com/actions/checkout/tree/v3/)
+- [setup-node](https://github.com/actions/setup-node/tree/v3/)
+- [cache](https://github.com/actions/cache/tree/v3/)
+- [action-slack](https://github.com/8398a7/action-slack/tree/v3/)
+
+### frontend-ci.yml
 
 ```yml
 name: Frontend CI
