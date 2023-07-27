@@ -33,7 +33,7 @@ jobs:
       matrix:
       // 매트릭스 전략 - 단일 작업 정의에서 변수를 사용하여 변수의 조합을 기반으로 여러 작업 실행
       // 아래와 같이 3 * 2 매핑 가능
-      // version: [10, 12, 14]
+         version: [10, 12, 14]
       // os: [ubuntu-latest, windows-latest]
         node-version: [18.16.1]
         // FIXME: 현재 우리 작업에서는 matrix 전략이 필요 없을듯..
