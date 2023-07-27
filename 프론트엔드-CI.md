@@ -1,5 +1,6 @@
 ## frontend-ci.yml
 
+https://docs.github.com/ko/actions/using-workflows/workflow-syntax-for-github-actions
 https://docs.github.com/ko/actions/learn-github-actions/expressions#status-check-functions
 
 ```yml
