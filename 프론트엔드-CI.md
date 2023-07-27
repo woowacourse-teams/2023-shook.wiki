@@ -54,6 +54,7 @@ jobs:
         with:
         # 작업에 정의된 입력 매개 변수의 map 자료(key-value)
           node-version: ${{ matrix.node-version }}
+          # node-version이 여러개 들어있었다면 여러개 다 실행
 
       - name: Cache dependencies
         id: cache
