@@ -1,5 +1,3 @@
-## Github Actions를 이용한 프론트엔드 테스트 CI
-
 ### github action 설명서
 
 https://docs.github.com/ko/actions/using-workflows/workflow-syntax-for-github-actions
