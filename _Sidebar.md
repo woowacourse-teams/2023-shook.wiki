@@ -7,6 +7,7 @@
 # 🖼️ 프로젝트 기획 관련 문서
 - [사용자 스토리 맵핑🗺️](https://github.com/woowacourse-teams/2023-shook/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%A7%B5%ED%95%91)
 - [최우선 페르소나🎭](https://github.com/woowacourse-teams/2023-shook/wiki/%EC%B5%9C%EC%9A%B0%EC%84%A0-%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98)
+- [두번째 페르소나🎭](https://github.com/woowacourse-teams/2023-shook/wiki/%EB%91%90%EB%B2%88%EC%A7%B8-%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98-%F0%9F%8E%AD)
 
 # 👨🏻‍💻 개발 문서
 - [Git Branch 전략📃](https://github.com/woowacourse-teams/2023-shook/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
