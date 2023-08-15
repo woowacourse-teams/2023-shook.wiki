@@ -117,7 +117,3 @@ jobs:
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
 ```
-
-### 참고 사항
-
-FIXME: 현재 우리 작업에서는 matrix 전략이 필요 없을듯..
