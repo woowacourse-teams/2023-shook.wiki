@@ -47,7 +47,7 @@ jobs:
       # version: [10, 12, 14]
       # os: [ubuntu-latest, windows-latest]
         node-version: [18.16.1]
-        # FIXME: 현재 우리 작업에서는 matrix 전략이 필요 없을듯..
+        # NOTE: 현재 우리 작업에서는 matrix 전략이 필요 없어서 환경변수로 수정함.
         # 18.16.1은 node.js 18 버전의 lts
 
     steps:
