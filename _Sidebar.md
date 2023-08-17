@@ -17,3 +17,4 @@
 - [프론트엔드 개발 문서📃](https://github.com/woowacourse-teams/2023-shook/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C#%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95)
 # ⚒️ 설계
 - [시스템 구조도](https://github.com/woowacourse-teams/2023-shook/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%A1%B0%EB%8F%84)
+- [ERD](https://github.com/woowacourse-teams/2023-shook/wiki/ERD)
